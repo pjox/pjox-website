@@ -1504,7 +1504,27 @@ of Large Corpora (CMLC-7)},
     });
     const filterBtns = filterWrap.querySelectorAll('.filter-btn');
 
+    // Papers that become visible (Show all, year filter, search) cascade in
+    // instead of popping. This uses filter/translate so it layers on top of
+    // the scroll-linked motion (which animates opacity/transform).
+    const calm = matchMedia('(prefers-reduced-motion: reduce)');
+    let filtersReady = false;
+    function cascadeIn(elements) {
+      if (!filtersReady || calm.matches || !elements.length) return;
+      const fold = innerHeight * 1.15;
+      let step = 0;
+      elements.forEach(el => {
+        const top = el.getBoundingClientRect().top;
+        if (top > fold || top < -el.offsetHeight) return;   // off-screen: the scroll motion takes over
+        el.animate(
+          [{ filter: 'opacity(0) blur(2px)', translate: '0 1.1rem' }, { filter: 'opacity(1) blur(0)', translate: '0 0' }],
+          { duration: 520, delay: Math.min(step++, 10) * 55, easing: 'cubic-bezier(.2, .7, .2, 1)', fill: 'backwards' }
+        );
+      });
+    }
+
     function applyFilters() {
+      const wasHidden = new Set([...pubs, ...yearGroups].filter(el => el.hidden));
       const query = searchInput.value.trim().toLowerCase();
       const isFiltered = activeYear !== 'all' || query.length > 0;
 
@@ -1544,6 +1564,12 @@ of Large Corpora (CMLC-7)},
       } else {
         statusEl.textContent = '';
       }
+
+      // headings and papers in document order, so the cascade reads top to bottom
+      cascadeIn([...document.querySelectorAll('.pub-year-group > .pub-year, .pub')].filter(el => {
+        const box = el.classList.contains('pub') ? el : el.parentElement;
+        return wasHidden.has(box) && !box.hidden;
+      }));
     }
 
     showAllBtn.addEventListener('click', () => {
@@ -1576,6 +1602,7 @@ of Large Corpora (CMLC-7)},
 
     // Apply initial 10-publication limit on load
     applyFilters();
+    filtersReady = true;
 
     // ── BibTeX modal ─────────────────────────────────────────────
     const bibModal = document.getElementById('bibtex-modal');
