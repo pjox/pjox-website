@@ -1,24 +1,36 @@
 .post-page main {
-  max-width: 48rem;
+  max-width: calc(var(--measure) + 2 * var(--gutter));
   margin-inline: auto;
-  padding: clamp(2.5rem, 7vw, 5rem) var(--gutter);
+  padding: clamp(1.5rem, 6vw, 3.5rem) var(--gutter) 2rem;
 }
-.post-page .wrap { max-width: 48rem; }
-.post-tags, .post-meta { display: flex; flex-wrap: wrap; gap: .25rem .85rem; }
-.post-tags, .post-meta, .prose figcaption { font: .875rem/1.5 var(--mono); color: var(--muted); }
-.post-title { font-size: clamp(2.25rem, 6vw, 4rem); margin-block: .55rem 1rem; letter-spacing: -.035em; }
-.post-meta { border-bottom: 1px solid var(--rule); padding-bottom: 1.5rem; margin-bottom: 1.75rem; }
-.prose { font-size: 1.0625rem; line-height: 1.75; }
-.prose > * + * { margin-block-start: 1.15rem; }
-.prose h2 { font-size: 1.75rem; margin-top: 2.2rem; }
-.prose h3 { font-size: 1.15rem; margin-top: 1.75rem; }
-.prose :is(ul, ol) { padding-inline-start: 1.5rem; }
-.prose blockquote { margin-inline: 0; border-inline-start: 3px solid var(--control); padding-inline-start: 1rem; }
-.prose code { font-size: .875em; background: var(--wash); padding: .1em .25em; }
-.prose pre { background: var(--wash); padding: 1rem; overflow: auto; }
-.prose pre code { padding: 0; }
-.prose hr { border: 0; border-top: 1px solid var(--rule); }
-.prose figure { margin-inline: 0; }
+.post-tags, .post-meta { display: flex; flex-wrap: wrap; gap: .25rem .6rem; color: var(--muted); font-size: 1rem; }
+.post-tags {
+  font-size: .75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: .14em;
+}
+.post-page .post-title {
+  font-size: clamp(2.1rem, 6.5vw, 3rem);
+  font-weight: 600;
+  line-height: 1.08;
+  letter-spacing: -.025em;
+  margin-block: .5rem .75rem;
+}
+.post-meta { font-size: .9375rem; margin-bottom: 2.5rem; }
 
-.post-page .post-title { font-weight: 650; letter-spacing: -.055em; }
-.prose pre { border-radius: .65rem; }
+.prose { font-size: 1.125rem; line-height: 1.7; }
+.prose > * + * { margin-block-start: 1.1em; }
+.prose a { text-decoration-color: color-mix(in srgb, currentColor 35%, transparent); }
+.prose h2 { font-size: 1.375rem; font-weight: 600; margin-top: 2.2em; }
+.prose h3 { font-size: 1.125rem; font-weight: 600; margin-top: 1.8em; }
+.prose :is(ul, ol) { padding-inline-start: 1.25rem; }
+.prose li + li { margin-top: .35em; }
+.prose blockquote { margin-inline: 0; border-inline-start: 2px solid var(--rule); padding-inline-start: 1.25rem; font-style: italic; color: var(--muted); }
+.prose code { font-size: .8em; background: var(--wash); padding: .1em .3em; border-radius: 3px; }
+.prose pre { background: var(--wash); padding: 1rem 1.25rem; overflow: auto; border-radius: 4px; font-size: .9375rem; line-height: 1.55; }
+.prose pre code { padding: 0; background: none; font-size: inherit; }
+.prose hr { border: 0; width: 2rem; margin-inline: 0; border-top: 1px solid var(--rule); margin-block: 2.5rem; }
+.prose figure { margin-inline: 0; }
+.prose figcaption { margin-top: .5rem; color: var(--muted); font-size: 1rem; font-style: italic; }
+.prose img { border-radius: 4px; }

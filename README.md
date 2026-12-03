@@ -46,6 +46,7 @@ The [generator](scripts/bib_to_html.py) replaces the section between the publica
 | [assets/home.css](assets/home.css) | Homepage layout, portrait, publication filters, and citation dialog |
 | [assets/post.css](assets/post.css) | Blog typography and article layout |
 | [assets/theme.js](assets/theme.js) | System theme detection and saved theme preferences |
+| [assets/fonts/](assets/fonts/) | Self-hosted Albert Sans typeface (SIL Open Font License) |
 | [scripts/og-card.html](scripts/og-card.html) | Artwork for the [social preview image](assets/og-image.png) |
 
 The portrait, CV, public PGP key, and favicon files live in [assets/](assets/).

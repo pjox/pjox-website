@@ -5,15 +5,13 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="robots" content="index, follow">
-  <meta name="theme-color" content="#f5f1e9">
+  <meta name="theme-color" content="#fafaf8">
 
   <!-- Primary SEO -->
   <title>Pedro Ortiz Suarez — NLP Researcher &amp; Principal Research Scientist</title>
   <meta name="description"
     content="Pedro Ortiz Suarez — Principal Research Scientist at Common Crawl Foundation. Research in large corpora, language modeling, and NLP for under-resourced languages.">
   <meta name="author" content="Pedro Ortiz Suarez">
-  <meta name="keywords"
-    content="Pedro Ortiz Suarez, NLP, natural language processing, language modeling, corpus linguistics, under-resourced languages, Common Crawl, machine translation, named entity recognition">
   <link rel="canonical" href="https://pjox.co/">
 
   <!-- Open Graph / Facebook / LinkedIn -->
@@ -25,6 +23,7 @@
   <meta property="og:description"
     content="Principal Research Scientist at Common Crawl Foundation. Working on large corpora, language modeling, and NLP for under-resourced languages.">
   <meta property="og:image" content="https://pjox.co/assets/og-image.png">
+  <meta property="og:image:type" content="image/png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Pedro Ortiz Suarez — NLP Researcher">
@@ -44,54 +43,121 @@
 
   <!-- JSON-LD structured data -->
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Person",
-    "name": "Pedro Ortiz Suarez",
-    "url": "https://pjox.co/",
-    "image": "https://pjox.co/assets/Pedro.webp",
-    "jobTitle": "Principal Research Scientist",
-    "worksFor": {
-      "@type": "Organization",
-      "name": "Common Crawl Foundation",
-      "url": "https://commoncrawl.org"
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://pjox.co/#website",
+      "url": "https://pjox.co/",
+      "name": "Pedro Ortiz Suarez",
+      "inLanguage": "en",
+      "publisher": {
+        "@id": "https://pjox.co/#person"
+      }
     },
-    "alumniOf": [
-      {"@type": "CollegeOrUniversity", "name": "Sorbonne Université"},
-      {"@type": "CollegeOrUniversity", "name": "Université Paris 8"},
-      {"@type": "CollegeOrUniversity", "name": "Aix-Marseille Université"},
-      {"@type": "CollegeOrUniversity", "name": "Universidad Nacional de Colombia"}
-    ],
-    "knowsAbout": [
-      "Natural Language Processing",
-      "Language Modeling",
-      "Corpus Linguistics",
-      "Machine Translation",
-      "Named Entity Recognition",
-      "Under-resourced Languages",
-      "Historical NLP"
-    ],
-    "sameAs": [
-      "https://github.com/pjox",
-      "https://twitter.com/pjox13",
-      "https://bsky.app/profile/pjox.bsky.social",
-      "https://mastodon.social/@pjox",
-      "https://www.linkedin.com/in/pjox/",
-      "https://scholar.google.fr/citations?user=5sNdyvkAAAAJ",
-      "https://orcid.org/0000-0003-0343-8852",
-      "https://arxiv.org/a/ortizsuarez_p_1.html",
-      "https://dblp.uni-trier.de/pid/254/0860.html"
-    ]
-  }
+    {
+      "@type": "ProfilePage",
+      "@id": "https://pjox.co/#profilepage",
+      "url": "https://pjox.co/",
+      "name": "Pedro Ortiz Suarez, NLP researcher",
+      "isPartOf": {
+        "@id": "https://pjox.co/#website"
+      },
+      "mainEntity": {
+        "@id": "https://pjox.co/#person"
+      },
+      "dateModified": "2026-12-03",
+      "inLanguage": "en"
+    },
+    {
+      "@type": "Person",
+      "@id": "https://pjox.co/#person",
+      "name": "Pedro Ortiz Suarez",
+      "givenName": "Pedro",
+      "familyName": "Ortiz Suarez",
+      "alternateName": "pjox",
+      "url": "https://pjox.co/",
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://pjox.co/assets/Pedro.webp",
+        "width": 800,
+        "height": 800
+      },
+      "description": "Principal Research Scientist at the Common Crawl Foundation, working on large corpora for training language models, with a focus on under-resourced and historical languages.",
+      "jobTitle": "Principal Research Scientist",
+      "worksFor": {
+        "@type": "Organization",
+        "name": "Common Crawl Foundation",
+        "url": "https://commoncrawl.org"
+      },
+      "alumniOf": [
+        {
+          "@type": "CollegeOrUniversity",
+          "name": "Sorbonne Université"
+        },
+        {
+          "@type": "CollegeOrUniversity",
+          "name": "Université Paris 8"
+        },
+        {
+          "@type": "CollegeOrUniversity",
+          "name": "Aix-Marseille Université"
+        },
+        {
+          "@type": "CollegeOrUniversity",
+          "name": "Universidad Nacional de Colombia"
+        }
+      ],
+      "hasCredential": {
+        "@type": "EducationalOccupationalCredential",
+        "credentialCategory": "degree",
+        "name": "PhD in Computer Science",
+        "recognizedBy": {
+          "@type": "CollegeOrUniversity",
+          "name": "Sorbonne Université"
+        }
+      },
+      "knowsAbout": [
+        "Natural Language Processing",
+        "Language Modeling",
+        "Corpus Linguistics",
+        "Machine Translation",
+        "Named Entity Recognition",
+        "Dependency Parsing",
+        "Under-resourced Languages",
+        "Historical NLP",
+        "Web Corpora"
+      ],
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "ORCID",
+        "value": "0000-0003-0343-8852"
+      },
+      "sameAs": [
+        "https://orcid.org/0000-0003-0343-8852",
+        "https://scholar.google.com/citations?user=5sNdyvkAAAAJ",
+        "https://github.com/pjox",
+        "https://gitlab.com/pjox",
+        "https://arxiv.org/a/ortizsuarez_p_1.html",
+        "https://dblp.org/pid/254/0860.html",
+        "https://cv.hal.science/pedro-ortiz-suarez",
+        "https://www.researchgate.net/profile/Pedro_Ortiz_Suarez",
+        "https://mastodon.social/@pjox",
+        "https://bsky.app/profile/pjox.bsky.social",
+        "https://www.linkedin.com/in/pjox/",
+        "https://twitter.com/pjox13"
+      ]
+    }
+  ]
+}
   </script>
-
-  <!-- Academicons for academic profile icons -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/academicons/1.9.4/css/academicons.min.css">
 
   <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 
+  <link rel="preload" href="assets/fonts/albert-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <script src="assets/theme.js"></script>
   <link rel="stylesheet" href="assets/site.css">
   <link rel="stylesheet" href="assets/home.css">
@@ -105,7 +171,7 @@
        ============================================================ -->
   <nav class="site-nav" aria-label="Main navigation">
     <div class="wrap nav-inner">
-      <a href="#about" class="nav-brand">
+      <a href="#top" class="nav-brand">
         <img src="assets/favicon.svg" alt="" width="30" height="30">
         <span>Pedro Ortiz Suarez</span>
       </a>
@@ -116,14 +182,6 @@
         <li><a href="#blog">Blog</a></li>
         <li><a href="assets/cv.pdf" class="nav-cv" target="_blank" rel="noopener">CV</a></li>
       </ul>
-      <label class="theme-control" hidden>
-        Theme
-        <select>
-          <option value="system">System</option>
-          <option value="light">Light</option>
-          <option value="dark">Dark</option>
-        </select>
-      </label>
       <button type="button" class="nav-toggle" id="nav-toggle" aria-controls="nav-links" aria-expanded="false"
         aria-label="Toggle navigation">
         <svg width="22" height="22" viewBox="0 0 22 22" fill="none" aria-hidden="true">
@@ -142,83 +200,49 @@
 
     <!-- ── ABOUT ───────────────────────────────────────────────── -->
     <section id="about" class="hero" aria-labelledby="about-heading">
-      <div class="hero-text">
-        <p class="eyebrow">Principal Research Scientist · Common Crawl Foundation</p>
-        <h1 class="hero-name" id="about-heading">Pedro Ortiz Suarez</h1>
-        <p class="bio">
-          I work on large corpora for training language models, with a particular focus
-          on under-resourced and historical languages. My research spans corpus linguistics,
-          language modeling, named entity recognition, dependency parsing, and machine
-          translation.
-        </p>
-
-        <ul class="profiles" aria-label="Profiles" role="list">
-          <li><a href="https://github.com/pjox" class="profile" target="_blank" rel="noopener">
-              <svg viewBox="0 0 16 16" aria-hidden="true">
-                <path
-                  d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z" />
-              </svg>GitHub</a></li>
-          <li><a href="https://gitlab.com/pjox" class="profile" target="_blank" rel="noopener">
-              <svg viewBox="0 0 24 24" aria-hidden="true">
-                <path
-                  d="M22.65 14.39L12 22.13 1.35 14.39a.84.84 0 01-.3-.94l1.22-3.78 2.44-7.51A.42.42 0 014.82 2a.43.43 0 01.58 0 .42.42 0 01.11.18l2.44 7.49h8.1l2.44-7.51A.42.42 0 0118.6 2a.43.43 0 01.58 0 .42.42 0 01.11.18l2.44 7.51L23 13.45a.84.84 0 01-.35.94z" />
-              </svg>GitLab</a></li>
-          <li><a href="https://scholar.google.fr/citations?user=5sNdyvkAAAAJ&amp;hl=en" class="profile"
-              target="_blank" rel="noopener"><i class="ai ai-google-scholar" aria-hidden="true"></i>Google Scholar</a>
-          </li>
-          <li><a href="https://orcid.org/0000-0003-0343-8852" class="profile" target="_blank" rel="noopener"><i
-                class="ai ai-orcid" aria-hidden="true"></i>ORCID</a></li>
-          <li><a href="https://arxiv.org/a/ortizsuarez_p_1.html" class="profile" target="_blank" rel="noopener"><i
-                class="ai ai-arxiv" aria-hidden="true"></i>arXiv</a></li>
-          <li><a href="https://dblp.uni-trier.de/pid/254/0860.html" class="profile" target="_blank" rel="noopener"><i
-                class="ai ai-dblp" aria-hidden="true"></i>DBLP</a></li>
-          <li><a href="https://cv.hal.science/pedro-ortiz-suarez" class="profile" target="_blank" rel="noopener"><i
-                class="ai ai-hal" aria-hidden="true"></i>HAL</a></li>
-          <li><a href="https://www.researchgate.net/profile/Pedro_Ortiz_Suarez" class="profile" target="_blank"
-              rel="noopener"><i class="ai ai-researchgate" aria-hidden="true"></i>ResearchGate</a></li>
-          <li><a href="https://mastodon.social/@pjox" class="profile" target="_blank" rel="me noopener">
-              <svg viewBox="0 0 24 24" aria-hidden="true">
-                <path
-                  d="M23.268 5.313c-.35-2.578-2.617-4.61-5.304-5.004C17.51.242 15.792 0 11.813 0h-.03c-3.98 0-4.835.242-5.288.309C3.882.692 1.496 2.518.917 5.127.64 6.412.61 7.837.661 9.143c.074 1.874.088 3.745.26 5.611.118 1.24.325 2.47.62 3.68.55 2.237 2.777 4.098 4.96 4.857 2.336.792 4.849.923 7.256.38.265-.061.527-.132.786-.213.585-.184 1.27-.39 1.774-.753a.057.057 0 00.023-.043v-1.809a.052.052 0 00-.066-.051c-1.517.363-3.072.546-4.632.546-2.73 0-3.463-1.284-3.674-1.818a5.593 5.593 0 01-.319-1.433.053.053 0 01.066-.054c1.517.363 3.072.546 4.632.546.376 0 .75 0 1.125-.01 1.57-.044 3.224-.124 4.768-.422.038-.008.077-.015.11-.024 2.435-.464 4.753-1.92 4.989-5.604.008-.145.03-1.52.03-1.67.002-.512.167-3.63-.024-5.545zm-3.748 9.195h-2.561V8.29c0-1.309-.55-1.976-1.67-1.976-1.23 0-1.846.79-1.846 2.35v3.403h-2.546V8.663c0-1.56-.617-2.35-1.848-2.35-1.112 0-1.668.668-1.67 1.977v6.218H5.011V8.105c0-1.31.337-2.35 1.011-3.12.696-.77 1.608-1.164 2.74-1.164 1.311 0 2.302.5 2.962 1.498l.638 1.06.638-1.06c.66-.999 1.65-1.498 2.96-1.498 1.13 0 2.043.395 2.74 1.164.675.77 1.012 1.81 1.012 3.12z" />
-              </svg>Mastodon</a></li>
-          <li><a href="https://bsky.app/profile/pjox.bsky.social" class="profile" target="_blank" rel="noopener">
-              <svg viewBox="0 0 24 24" aria-hidden="true">
-                <path
-                  d="M12 10.8c-1.087-2.114-4.046-6.053-6.798-7.995C2.566.944 1.561 1.266.902 1.565.139 1.908 0 3.08 0 3.768c0 .69.378 5.65.624 6.479.815 2.736 3.713 3.66 6.383 3.364.136-.02.275-.039.415-.056-.138.022-.276.04-.415.056-3.912.58-7.387 2.005-2.83 7.078 5.013 5.19 6.87-1.113 7.823-4.308.953 3.195 2.05 9.271 7.733 4.308 4.267-4.308 1.172-6.498-2.74-7.078a8.741 8.741 0 01-.415-.056c.14.017.279.036.415.056 2.67.297 5.568-.628 6.383-3.364.246-.828.624-5.79.624-6.478 0-.69-.139-1.861-.902-2.204-.659-.299-1.664-.62-4.3 1.24C16.046 4.748 13.087 8.687 12 10.8z" />
-              </svg>Bluesky</a></li>
-          <li><a href="https://www.linkedin.com/in/pjox/" class="profile" target="_blank" rel="noopener">
-              <svg viewBox="0 0 24 24" aria-hidden="true">
-                <path
-                  d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
-              </svg>LinkedIn</a></li>
-          <li><a href="https://twitter.com/pjox13" class="profile" target="_blank" rel="noopener">
-              <svg viewBox="0 0 24 24" aria-hidden="true">
-                <path
-                  d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
-              </svg>X</a></li>
-        </ul>
-
-        <div class="hero-actions">
-          <a href="assets/cv.pdf" class="btn btn-primary" target="_blank" rel="noopener">
-            <svg viewBox="0 0 24 24" aria-hidden="true">
-              <path
-                d="M14 2H6c-1.1 0-1.99.9-1.99 2L4 20c0 1.1.89 2 1.99 2H18c1.1 0 2-.9 2-2V8l-6-6zm2 16H8v-2h8v2zm0-4H8v-2h8v2zm-3-5V3.5L18.5 9H13z" />
-            </svg>Download CV (PDF)</a>
-          <a href="assets/PedroJOrtiz.asc" class="btn btn-secondary" download>
-            <svg viewBox="0 0 24 24" aria-hidden="true">
-              <path
-                d="M18 8h-1V6c0-2.76-2.24-5-5-5S7 3.24 7 6v2H6c-1.1 0-2 .9-2 2v10c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V10c0-1.1-.9-2-2-2zm-6 9c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2zm3.1-9H8.9V6c0-1.71 1.39-3.1 3.1-3.1 1.71 0 3.1 1.39 3.1 3.1v2z" />
-            </svg>PGP public key</a>
+      <div class="hero-head">
+        <div>
+          <h1 class="hero-name" id="about-heading">Pedro Ortiz Suarez</h1>
+          <p class="hero-role">Principal Research Scientist, <a href="https://commoncrawl.org" target="_blank" rel="noopener">Common Crawl Foundation</a></p>
         </div>
+        <span class="portrait"><img src="assets/Pedro-mono.webp" alt="Portrait of Pedro Ortiz Suarez" width="800" height="800" fetchpriority="high"><img class="portrait-colour" src="assets/Pedro.webp" alt="" width="800" height="800" decoding="async"><canvas class="portrait-gl" aria-hidden="true" hidden></canvas></span>
       </div>
 
-      <img src="assets/Pedro.webp" alt="Portrait of Pedro Ortiz Suarez" class="portrait" width="300" height="375">
+      <p class="bio">
+        I work on large corpora for training language models, with a particular focus
+        on under-resourced and historical languages. My research spans corpus linguistics,
+        language modeling, named entity recognition, dependency parsing, and machine
+        translation.
+      </p>
+
+      <div class="hero-more">
+        Elsewhere:
+        <ul class="profiles" aria-label="Profiles" role="list">
+          <li><a href="https://github.com/pjox" target="_blank" rel="me noopener">GitHub</a></li>
+          <li><a href="https://gitlab.com/pjox" target="_blank" rel="me noopener">GitLab</a></li>
+          <li><a href="https://scholar.google.fr/citations?user=5sNdyvkAAAAJ&amp;hl=en" target="_blank" rel="me noopener">Google Scholar</a></li>
+          <li><a href="https://orcid.org/0000-0003-0343-8852" target="_blank" rel="me noopener">ORCID</a></li>
+          <li><a href="https://arxiv.org/a/ortizsuarez_p_1.html" target="_blank" rel="me noopener">arXiv</a></li>
+          <li><a href="https://dblp.uni-trier.de/pid/254/0860.html" target="_blank" rel="me noopener">DBLP</a></li>
+          <li><a href="https://cv.hal.science/pedro-ortiz-suarez" target="_blank" rel="me noopener">HAL</a></li>
+          <li><a href="https://www.researchgate.net/profile/Pedro_Ortiz_Suarez" target="_blank" rel="me noopener">ResearchGate</a></li>
+          <li><a href="https://mastodon.social/@pjox" target="_blank" rel="me noopener">Mastodon</a></li>
+          <li><a href="https://bsky.app/profile/pjox.bsky.social" target="_blank" rel="me noopener">Bluesky</a></li>
+          <li><a href="https://www.linkedin.com/in/pjox/" target="_blank" rel="me noopener">LinkedIn</a></li>
+          <li><a href="https://twitter.com/pjox13" target="_blank" rel="me noopener">X</a></li>
+        </ul>
+      </div>
+      <p class="hero-more hero-actions">
+        <a href="assets/cv.pdf" target="_blank" rel="noopener">Curriculum vitae</a> (PDF)
+        and <a href="assets/PedroJOrtiz.asc" download>PGP public key</a>.
+      </p>
+      <p class="print-contact">pjox.co · github.com/pjox · orcid.org/0000-0003-0343-8852 · scholar.google.com/citations?user=5sNdyvkAAAAJ</p>
     </section>
 
     <!-- ── RESEARCH ────────────────────────────────────────────── -->
     <section id="research" class="split" aria-labelledby="research-heading">
       <div class="split-head">
-        <h2 id="research-heading">Research &amp; Education</h2>
+        <h2 id="research-heading">Research &amp; education</h2>
       </div>
 
       <div class="split-body">
@@ -275,14 +299,15 @@
 
       <div class="pub-toolbar">
         <div class="pub-search-field">
-          <label for="pub-search">Search title, author or venue</label>
+          <label for="pub-search">Search publications</label>
           <div class="pub-search-box">
             <svg viewBox="0 0 24 24" aria-hidden="true">
               <circle cx="11" cy="11" r="7" />
               <path d="M20 20l-4-4" />
             </svg>
-            <input type="search" id="pub-search" class="pub-search" placeholder="e.g. OSCAR, Sagot, LREC"
-              autocomplete="off" spellcheck="false">
+            <input type="search" id="pub-search" class="pub-search" placeholder="Search by title, author or venue"
+              autocomplete="off" spellcheck="false" enterkeyhint="search" aria-keyshortcuts="/">
+            <kbd class="pub-search-kbd" aria-hidden="true">/</kbd>
           </div>
         </div>
         <!-- Year buttons are built from the year groups below, so new years appear automatically -->
@@ -318,8 +343,7 @@
           </article>
 
           <article class="pub fade-in" data-year="2026">
-            <h4 class="pub-title"><a href="https://aclanthology.org/2026.lrec-1.603/" target="_blank" rel="noopener">SciLaD: A Large-Scale, Transparent, Reproducible Dataset for Natural Scientific Language
-Processing</a></h4>
+            <h4 class="pub-title"><a href="https://aclanthology.org/2026.lrec-1.603/" target="_blank" rel="noopener">SciLaD: A Large-Scale, Transparent, Reproducible Dataset for Natural Scientific Language Processing</a></h4>
             <p class="pub-authors">Luca Foppiano, Sotaro Takeshita, <span class="me">Pedro Ortiz Suarez</span>, Ekaterina Borisova, Raia Abu Ahmad, Malte Ostendorff, Fabio Barth, Julian Moreno-Schneider, Georg Rehm</p>
             <p class="pub-venue">Proceedings of the Fifteenth Language Resources and Evaluation Conference</p>
             <div class="pub-links">
@@ -448,8 +472,7 @@ Okabe, Shu and Shmatova, Mariya and Ortiz Suarez, Pedro},
           </article>
 
           <article class="pub fade-in" data-year="2025">
-            <h4 class="pub-title"><a href="https://aclanthology.org/2025.trl-1.10/" target="_blank" rel="noopener">Table Understanding and (Multimodal) LLMs: A Cross-Domain Case Study
-on Scientific vs.\ Non-Scientific Data</a></h4>
+            <h4 class="pub-title"><a href="https://aclanthology.org/2025.trl-1.10/" target="_blank" rel="noopener">Table Understanding and (Multimodal) LLMs: A Cross-Domain Case Study on Scientific vs. Non-Scientific Data</a></h4>
             <p class="pub-authors">Ekaterina Borisova, Fabio Barth, Nils Feldhus, Raia Abu Ahmad, Malte Ostendorff, <span class="me">Pedro Ortiz Suarez</span>, Georg Rehm, Sebastian Möller</p>
             <p class="pub-venue">Proceedings of the 4th Table Representation Learning Workshop</p>
             <div class="pub-links">
@@ -527,8 +550,7 @@ Bawden, Rachel and Sagot, Benoît},
           </article>
 
           <article class="pub fade-in" data-year="2025">
-            <h4 class="pub-title"><a href="https://doi.org/10.1609/aaaiss.v7i1.36866" target="_blank" rel="noopener">A Framework for Ethical Data Removal from Language Resources: An Example from Low-Resource
-Language Communities</a></h4>
+            <h4 class="pub-title"><a href="https://doi.org/10.1609/aaaiss.v7i1.36866" target="_blank" rel="noopener">A Framework for Ethical Data Removal from Language Resources: An Example from Low-Resource Language Communities</a></h4>
             <p class="pub-authors">Sarah Luger, Rafael Mosquera-Gómez, Pedro Ortiz Suárez, Thom Vaughan</p>
             <p class="pub-venue">Proceedings of the AAAI Symposium Series</p>
             <div class="pub-links">
@@ -632,8 +654,7 @@ Sifa, Rafet and Kesselheim, Stefan and Flores-Herr, Nicolas},
           </article>
 
           <article class="pub fade-in" data-year="2024">
-            <h4 class="pub-title"><a href="https://doi.org/10.18653/v1/2024.wmt-1.23" target="_blank" rel="noopener">Occiglot at WMT24: European Open-source Large Language Models
-Evaluated on Translation</a></h4>
+            <h4 class="pub-title"><a href="https://doi.org/10.18653/v1/2024.wmt-1.23" target="_blank" rel="noopener">Occiglot at WMT24: European Open-source Large Language Models Evaluated on Translation</a></h4>
             <p class="pub-authors">Eleftherios Avramidis, Annika Grutzner-Zahn, Manuel Brack, Patrick Schramowski, <span class="me">Pedro Ortiz Suarez</span>, Malte Ostendorff, Fabio Barth, Shushen Manakhimova, Vivien Macketanz, Georg Rehm, Kristian Kersting</p>
             <p class="pub-venue">Proceedings of the Ninth Conference on Machine Translation, WMT 2024</p>
             <div class="pub-links">
@@ -750,8 +771,7 @@ van Strien, Daniel and Talat, Zeerak and Jernite, Yacine},
           </article>
 
           <article class="pub fade-in" data-year="2024">
-            <h4 class="pub-title"><a href="https://aclanthology.org/2024.lrec-main.31" target="_blank" rel="noopener">A CURATEd CATalog: Rethinking the Extraction of Pretraining
-Corpora for Mid-Resourced Languages</a></h4>
+            <h4 class="pub-title"><a href="https://aclanthology.org/2024.lrec-main.31" target="_blank" rel="noopener">A CURATEd CATalog: Rethinking the Extraction of Pretraining Corpora for Mid-Resourced Languages</a></h4>
             <p class="pub-authors">Jorge Palomar-Giner, Jose Javier Saiz, Ferran Espuna, Mario Mina, Severino Da Dalt, Joan Llop, Malte Ostendorff, <span class="me">Pedro Ortiz Suarez</span>, Georg Rehm, Aitor Gonzalez-Agirre, Marta Villegas</p>
             <p class="pub-venue">Proceedings of the 2024 Joint International Conference on Computational Linguistics, Language Resources and Evaluation, LREC/COLING 2024</p>
             <div class="pub-links">
@@ -781,8 +801,7 @@ LREC/COLING 2024},
         <div class="pub-list">
 
           <article class="pub fade-in" data-year="2023">
-            <h4 class="pub-title"><a href="https://doi.org/10.48550/arXiv.2309.10923" target="_blank" rel="noopener">Semi-automatic staging area for high-quality structured data
-extraction from scientific literature</a></h4>
+            <h4 class="pub-title"><a href="https://doi.org/10.48550/arXiv.2309.10923" target="_blank" rel="noopener">Semi-automatic staging area for high-quality structured data extraction from scientific literature</a></h4>
             <p class="pub-authors">Luca Foppiano, Tomoya Mato, Kensei Terashima, <span class="me">Pedro Ortiz Suarez</span>, Taku Tou, Chikako Sakai, Wei-Sheng Wang, Toshiyuki Amagasa, Yoshihiko Takano, Masashi Ishii</p>
             <p class="pub-venue pub-venue--preprint">Preprint</p>
             <div class="pub-links">
@@ -832,8 +851,7 @@ Evaluation (LREC 2022)},
           </article>
 
           <article class="pub fade-in" data-year="2022">
-            <h4 class="pub-title"><a href="https://hal.science/hal-03930542v1" target="_blank" rel="noopener">Gallic(orpor)a : Extraction, annotation et diffusion de l’information textuelle et visuelle en
-diachronie longue</a></h4>
+            <h4 class="pub-title"><a href="https://hal.science/hal-03930542v1" target="_blank" rel="noopener">Gallic(orpor)a : Extraction, annotation et diffusion de l’information textuelle et visuelle en diachronie longue</a></h4>
             <p class="pub-authors">Benoît Sagot, Laurent Romary, Rachel Bawden, Pedro Javier Ortiz Suárez, Kelly Christensen, Simon Gabay, Ariane Pinche, Jean-Baptiste Camps</p>
             <p class="pub-venue">DataLab de la BnF : Restitution des travaux 2022</p>
             <div class="pub-links">
@@ -870,8 +888,7 @@ diachronie longue}},
           </article>
 
           <article class="pub fade-in" data-year="2022">
-            <h4 class="pub-title"><a href="https://doi.org/10.48550/arXiv.2210.15600" target="_blank" rel="noopener">Automatic Extraction of Materials and Properties from
-Superconductors Scientific Literature</a></h4>
+            <h4 class="pub-title"><a href="https://doi.org/10.48550/arXiv.2210.15600" target="_blank" rel="noopener">Automatic Extraction of Materials and Properties from Superconductors Scientific Literature</a></h4>
             <p class="pub-authors">Luca Foppiano, Pedro Baptista de Castro, <span class="me">Pedro Ortiz Suarez</span>, Kensei Terashima, Yoshihiko Takano, Masashi Ishii</p>
             <p class="pub-venue pub-venue--preprint">Preprint</p>
             <div class="pub-links">
@@ -891,8 +908,7 @@ Superconductors Scientific Literature}},
           </article>
 
           <article class="pub fade-in" data-year="2022">
-            <h4 class="pub-title"><a href="https://aclanthology.org/2022.jeptalnrecital-taln.15" target="_blank" rel="noopener">Le projet FREEM: ressources, outils et enjeux pour l&#x27;étude
-du français d&#x27;Ancien Régime</a></h4>
+            <h4 class="pub-title"><a href="https://aclanthology.org/2022.jeptalnrecital-taln.15" target="_blank" rel="noopener">Le projet FREEM: ressources, outils et enjeux pour l&#x27;étude du français d&#x27;Ancien Régime</a></h4>
             <p class="pub-authors">Simon Gabay, <span class="me">Pedro Ortiz Suarez</span>, Rachel Bawden, Alexandre Bartz, Philippe Gambette, Benoît Sagot</p>
             <p class="pub-venue">Actes de la 29e Conférence sur le Traitement Automatique des Langues Naturelles (TALN 2022)</p>
             <div class="pub-links">
@@ -913,8 +929,7 @@ Langues Naturelles (TALN 2022)},
           </article>
 
           <article class="pub fade-in" data-year="2022">
-            <h4 class="pub-title"><a href="https://aclanthology.org/2022.lrec-1.359" target="_blank" rel="noopener">From FreEM to D&#x27;AlemBERT: a Large Corpus and a Language
-Model for Early Modern French</a></h4>
+            <h4 class="pub-title"><a href="https://aclanthology.org/2022.lrec-1.359" target="_blank" rel="noopener">From FreEM to D&#x27;AlemBERT: a Large Corpus and a Language Model for Early Modern French</a></h4>
             <p class="pub-authors">Simon Gabay, <span class="me">Pedro Ortiz Suarez</span>, Alexandre Bartz, Alix Chague, Rachel Bawden, Philippe Gambette, Benoît Sagot</p>
             <p class="pub-venue">Proceedings of the 13th Conference on Language Resources and Evaluation (LREC 2022)</p>
             <div class="pub-links">
@@ -957,8 +972,7 @@ Evaluation (LREC 2022)},
           </article>
 
           <article class="pub fade-in" data-year="2022">
-            <h4 class="pub-title"><a href="https://doi.org/10.48550/arXiv.2212.10440" target="_blank" rel="noopener">Perplexed by Quality: A Perplexity-based Method for Adult and
-Harmful Content Detection in Multilingual Heterogeneous Web Data</a></h4>
+            <h4 class="pub-title"><a href="https://doi.org/10.48550/arXiv.2212.10440" target="_blank" rel="noopener">Perplexed by Quality: A Perplexity-based Method for Adult and Harmful Content Detection in Multilingual Heterogeneous Web Data</a></h4>
             <p class="pub-authors">Tim Jansen, Yangling Tong, Victoria Zevallos, <span class="me">Pedro Ortiz Suarez</span></p>
             <p class="pub-venue pub-venue--preprint">Preprint</p>
             <div class="pub-links">
@@ -1054,8 +1068,7 @@ Linguistics (COLING 2022)},
           </article>
 
           <article class="pub fade-in" data-year="2022">
-            <h4 class="pub-title"><a href="https://theses.fr/2022SORUS179" target="_blank" rel="noopener">A Data-driven Approach to Natural Language Processing for
-Contemporary and Historical French</a></h4>
+            <h4 class="pub-title"><a href="https://theses.fr/2022SORUS179" target="_blank" rel="noopener">A Data-driven Approach to Natural Language Processing for Contemporary and Historical French</a></h4>
             <p class="pub-authors"><span class="me">Pedro Ortiz Suarez</span></p>
             <p class="pub-venue pub-venue--thesis">PhD Thesis · Sorbonne Université</p>
             <div class="pub-links">
@@ -1081,8 +1094,7 @@ Contemporary and Historical French}},
         <div class="pub-list">
 
           <article class="pub fade-in" data-year="2021">
-            <h4 class="pub-title"><a href="https://arxiv.org/abs/2107.07253" target="_blank" rel="noopener">Ungoliant: An Optimized Pipeline for the Generation of a Very
-Large-Scale Multilingual Web Corpus</a></h4>
+            <h4 class="pub-title"><a href="https://arxiv.org/abs/2107.07253" target="_blank" rel="noopener">Ungoliant: An Optimized Pipeline for the Generation of a Very Large-Scale Multilingual Web Corpus</a></h4>
             <p class="pub-authors">Julien Abadji, <span class="me">Pedro Ortiz Suarez</span>, Laurent Romary, Benoît Sagot</p>
             <p class="pub-venue">Proceedings of the Workshop on Challenges in the Management of Large Corpora (CMLC-9)</p>
             <div class="pub-links">
@@ -1171,8 +1183,7 @@ Computational Linguistics (ACL 2020)},
           </article>
 
           <article class="pub fade-in" data-year="2020">
-            <h4 class="pub-title"><a href="https://aclanthology.org/2020.jeptalnrecital-taln.5" target="_blank" rel="noopener">Les modèles de langue contextuels Camembert pour le Français:
-impact de la taille et de l&#x27;hétérogénéité des données d&#x27;entrainement</a></h4>
+            <h4 class="pub-title"><a href="https://aclanthology.org/2020.jeptalnrecital-taln.5" target="_blank" rel="noopener">Les modèles de langue contextuels Camembert pour le Français: impact de la taille et de l&#x27;hétérogénéité des données d&#x27;entrainement</a></h4>
             <p class="pub-authors">Louis Martin, Benjamin Muller, <span class="me">Pedro Ortiz Suarez</span>, Yoann Dupont, Laurent Romary, Eric de la Clergerie, Benoît Sagot, Djame Seddah</p>
             <p class="pub-venue">Actes de la 27e Conférence sur le Traitement Automatique des Langues Naturelles (TALN 2020)</p>
             <div class="pub-links">
@@ -1194,8 +1205,7 @@ Langues Naturelles (TALN 2020)},
           </article>
 
           <article class="pub fade-in" data-year="2020">
-            <h4 class="pub-title"><a href="https://aclanthology.org/2020.acl-main.156" target="_blank" rel="noopener">A Monolingual Approach to Contextualized Word Embeddings for
-Mid-Resource Languages</a></h4>
+            <h4 class="pub-title"><a href="https://aclanthology.org/2020.acl-main.156" target="_blank" rel="noopener">A Monolingual Approach to Contextualized Word Embeddings for Mid-Resource Languages</a></h4>
             <p class="pub-authors"><span class="me">Pedro Ortiz Suarez</span>, Laurent Romary, Benoît Sagot</p>
             <p class="pub-venue">Proceedings of the 58th Annual Meeting of the Association for Computational Linguistics (ACL 2020)</p>
             <div class="pub-links">
@@ -1238,8 +1248,7 @@ Evaluation (LREC 2020)},
           </article>
 
           <article class="pub fade-in" data-year="2020">
-            <h4 class="pub-title"><a href="https://ceur-ws.org/Vol-2696/paper_203.pdf" target="_blank" rel="noopener">SinNer@CLEF-HIPE2020: Sinful Adaptation of SotA Models for
-Named Entity Recognition in Historical French and German Newspapers</a></h4>
+            <h4 class="pub-title"><a href="https://ceur-ws.org/Vol-2696/paper_203.pdf" target="_blank" rel="noopener">SinNer@CLEF-HIPE2020: Sinful Adaptation of SotA Models for Named Entity Recognition in Historical French and German Newspapers</a></h4>
             <p class="pub-authors"><span class="me">Pedro Ortiz Suarez</span>, Yoann Dupont, Gael Lejeune, Tian Tian</p>
             <p class="pub-venue">Working Notes of CLEF 2020</p>
             <div class="pub-links">
@@ -1257,8 +1266,7 @@ Named Entity Recognition in Historical French and German Newspapers}},
           </article>
 
           <article class="pub fade-in" data-year="2020">
-            <h4 class="pub-title"><a href="https://aclanthology.org/2020.cmlc-1.3" target="_blank" rel="noopener">French Contextualized Word-Embeddings with a sip of CaBeRnet:
-a New French Balanced Reference Corpus</a></h4>
+            <h4 class="pub-title"><a href="https://aclanthology.org/2020.cmlc-1.3" target="_blank" rel="noopener">French Contextualized Word-Embeddings with a sip of CaBeRnet: a New French Balanced Reference Corpus</a></h4>
             <p class="pub-authors">Murielle Popa-Fabre, <span class="me">Pedro Ortiz Suarez</span>, Benoît Sagot, Eric de la Clergerie</p>
             <p class="pub-venue">Proceedings of the 8th Workshop on Challenges in the Management of Large Corpora (CMLC-8)</p>
             <div class="pub-links">
@@ -1279,8 +1287,7 @@ of Large Corpora (CMLC-8)},
           </article>
 
           <article class="pub fade-in" data-year="2020">
-            <h4 class="pub-title"><a href="https://aclanthology.org/2020.acl-main.107" target="_blank" rel="noopener">Building a User-Generated Content North-African Arabizi Treebank:
-Tackling Hell</a></h4>
+            <h4 class="pub-title"><a href="https://aclanthology.org/2020.acl-main.107" target="_blank" rel="noopener">Building a User-Generated Content North-African Arabizi Treebank: Tackling Hell</a></h4>
             <p class="pub-authors">Djame Seddah, Farah Essaidi, Amal Fethi, Matthieu Futeral, Benjamin Muller, <span class="me">Pedro Ortiz Suarez</span>, Benoît Sagot, Abhishek Srivastava</p>
             <p class="pub-venue">Proceedings of the 58th Annual Meeting of the Association for Computational Linguistics (ACL 2020)</p>
             <div class="pub-links">
@@ -1311,8 +1318,7 @@ Computational Linguistics (ACL 2020)},
         <div class="pub-list">
 
           <article class="pub fade-in" data-year="2019">
-            <h4 class="pub-title"><a href="https://halshs.archives-ouvertes.fr/halshs-02272410" target="_blank" rel="noopener">How OCR Performance can Impact on the Automatic Extraction of
-Dictionary Content Structures</a></h4>
+            <h4 class="pub-title"><a href="https://halshs.archives-ouvertes.fr/halshs-02272410" target="_blank" rel="noopener">How OCR Performance can Impact on the Automatic Extraction of Dictionary Content Structures</a></h4>
             <p class="pub-authors">Mohamed Khemakhem, Ioana Galleron, Geoffrey Williams, Laurent Romary, <span class="me">Pedro Ortiz Suarez</span></p>
             <p class="pub-venue">Proceedings of the Text Encoding Initiative Conference (TEI 2019)</p>
             <div class="pub-links">
@@ -1331,8 +1337,7 @@ Dictionary Content Structures}},
           </article>
 
           <article class="pub fade-in" data-year="2019">
-            <h4 class="pub-title"><a href="https://oscar-corpus.com" target="_blank" rel="noopener">Asynchronous Pipeline for Processing Huge Corpora on Medium to
-Low Resource Infrastructures</a></h4>
+            <h4 class="pub-title"><a href="https://oscar-corpus.com" target="_blank" rel="noopener">Asynchronous Pipeline for Processing Huge Corpora on Medium to Low Resource Infrastructures</a></h4>
             <p class="pub-authors"><span class="me">Pedro Ortiz Suarez</span>, Benoît Sagot, Laurent Romary</p>
             <p class="pub-venue">Proceedings of the 7th Workshop on Challenges in the Management of Large Corpora (CMLC-7)</p>
             <div class="pub-links">
@@ -1411,7 +1416,15 @@ of Large Corpora (CMLC-7)},
       </p>
       <nav class="footer-links" aria-label="Footer links">
         <a href="https://github.com/pjox/pjox-website" target="_blank" rel="noopener">Source</a>
-        <a href="#about">Back to top</a>
+        <a href="#top">Back to top</a>
+        <label class="theme-control" hidden>
+          <span class="visually-hidden">Theme</span>
+          <select>
+            <option value="system">Auto theme</option>
+            <option value="light">Light theme</option>
+            <option value="dark">Dark theme</option>
+          </select>
+        </label>
       </nav>
     </div>
   </footer>
@@ -1550,6 +1563,17 @@ of Large Corpora (CMLC-7)},
     });
     searchInput.addEventListener('input', applyFilters);
 
+    // Press "/" anywhere (outside a text field) to jump to the search box
+    document.addEventListener('keydown', event => {
+      if (event.key !== '/' || event.metaKey || event.ctrlKey || event.altKey) return;
+      const target = event.target;
+      if (target.closest('input, textarea, select, [contenteditable="true"]')) return;
+      if (!document.getElementById('bibtex-modal').hidden) return;
+      event.preventDefault();
+      searchInput.focus({ preventScroll: true });
+      searchInput.scrollIntoView({ block: 'center' });
+    });
+
     // Apply initial 10-publication limit on load
     applyFilters();
 
@@ -1623,6 +1647,156 @@ of Large Corpora (CMLC-7)},
         const pre = btn.closest('.pub').querySelector('.pub-bibtex');
         if (pre) openBibModal(pre.textContent.trim(), btn);
       });
+    });
+
+    // ── Portrait hover: iridescent WebGL reveal ─────────────────────────
+    // Inspired by lpx.org.uk's shader: every pixel's colour is a set of
+    // offset sine waves running over its distance from the centre and time,
+    // giving smooth iridescent bands. On hover the bands roll outwards and the
+    // original colour photo appears behind them; on leaving it reverses.
+    (() => {
+      const wrap = document.querySelector('.portrait');
+      const canvas = wrap?.querySelector('.portrait-gl');
+      const src = wrap?.querySelector('.portrait-colour');
+      if (!wrap || !canvas || !src) return;
+      if (!matchMedia('(hover: hover)').matches) return;
+      if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      const gl = canvas.getContext('webgl', { premultipliedAlpha: true, alpha: true });
+      if (!gl) return;
+
+      const vert = 'attribute vec2 p; varying vec2 v; void main(){ v = p * .5 + .5; gl_Position = vec4(p, 0., 1.); }';
+      const frag = `
+        precision highp float;
+        varying vec2 v;
+        uniform sampler2D uPhoto;
+        uniform float uProg;   // 0 = tinted, 1 = full colour
+        uniform float uTime;
+        uniform vec3 uPal;     // palette offsets, as in the lpx shader
+        uniform vec2 uOrigin;  // where this reveal starts (random, off-centre)
+        uniform float uSeed;
+        float lum(vec3 c){ return dot(c, vec3(.299, .587, .114)); }
+        vec3 irid(float t){
+          return .55 + .45 * vec3(
+            sin(uPal.x + 3.2 + t) * cos(t * 1.5),
+            sin(uPal.y + 2.5 + t) * sin(t * 1.5),
+            sin(uPal.z + 2.5 + t) * cos(t * 3.5));
+        }
+        void main(){
+          vec2 uv = vec2(v.x, 1. - v.y);
+          vec3 photo = texture2D(uPhoto, uv).rgb;
+          // distance from a random off-centre origin, pushed around by the same
+          // swirling warp terms the lpx shader uses, so the front is lopsided
+          vec2 q = (v * 2. - 1.) - uOrigin;
+          float ang = atan(q.y, q.x);
+          float rr = length(q);
+          float t = uTime * .9 + uSeed;
+          float warp = sin(q.y * 3. + t * 1.7) * cos(ang * 2. + t)
+                     + sin(rr * 5. - t * .9) * .5
+                     + cos(q.x * 4. - t * 1.3) * sin(ang * 3. - t * .7) * .6;
+          float r = rr * (.62 + .1 * sin(ang + uSeed)) + warp * .16;
+          // reveal front travels outwards from the centre with a soft edge
+          float front = uProg * 1.85 - .12;
+          float a = smoothstep(r - .02, r + .28, front);
+          // iridescent bands, strongest just behind the front and mid-transition
+          vec3 c = irid(r * 3.2 - uTime * 1.6);
+          c = mix(vec3(lum(c)), c, .55);                      // soften saturation
+          float band = smoothstep(.38, 0., abs(front - r - .12)) * sin(3.14159 * clamp(uProg, 0., 1.));
+          vec3 tinted = c * (lum(photo) / max(lum(c), .05));   // keep the photo's light and shade
+          vec3 col = mix(photo, tinted, clamp(band * .65, 0., 1.));
+          gl_FragColor = vec4(col * a, a);
+        }`;
+      const sh = (type, code) => { const s = gl.createShader(type); gl.shaderSource(s, code); gl.compileShader(s); return gl.getShaderParameter(s, gl.COMPILE_STATUS) ? s : null; };
+      const vs = sh(gl.VERTEX_SHADER, vert), fs = sh(gl.FRAGMENT_SHADER, frag);
+      if (!vs || !fs) return;
+      const prog = gl.createProgram();
+      gl.attachShader(prog, vs); gl.attachShader(prog, fs); gl.linkProgram(prog);
+      if (!gl.getProgramParameter(prog, gl.LINK_STATUS)) return;
+      gl.useProgram(prog);
+      gl.bindBuffer(gl.ARRAY_BUFFER, gl.createBuffer());
+      gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1, -1, 1, -1, -1, 1, 1, 1]), gl.STATIC_DRAW);
+      const loc = gl.getAttribLocation(prog, 'p');
+      gl.enableVertexAttribArray(loc);
+      gl.vertexAttribPointer(loc, 2, gl.FLOAT, false, 0, 0);
+      const uProg = gl.getUniformLocation(prog, 'uProg');
+      const uTime = gl.getUniformLocation(prog, 'uTime');
+      const uPal = gl.getUniformLocation(prog, 'uPal');
+      const uOrigin = gl.getUniformLocation(prog, 'uOrigin');
+      const uSeed = gl.getUniformLocation(prog, 'uSeed');
+      let origin = [0, 0], seed = 0;
+
+      // a few of lpx's palette offsets; each hover picks a different one
+      const palettes = [[1.4, 2, 4.2], [1.6, 3.6, 1.8], [3.2, 2.8, 4], [2, 1.4, 3.8], [1.8, 4, 2.4], [1.2, 2.2, 4.4], [2.4, 3.4, 4.2], [3, 1.8, 4.4]];
+      let palette = Math.floor(Math.random() * palettes.length);
+
+      const start = () => {
+        const tex = gl.createTexture();
+        gl.bindTexture(gl.TEXTURE_2D, tex);
+        gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.LINEAR);
+        gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE);
+        gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE);
+        try {
+          gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, gl.RGBA, gl.UNSIGNED_BYTE, src);
+        } catch { return; }   // e.g. opened from file:// - keep the CSS fade
+        canvas.hidden = false;
+        wrap.classList.add('has-gl');
+
+        let progress = 0, target = 0, last = 0, time = 0, raf = 0;
+        const size = () => {
+          const px = Math.round(wrap.clientWidth * Math.min(devicePixelRatio || 1, 2));
+          if (canvas.width !== px) { canvas.width = canvas.height = px; gl.viewport(0, 0, px, px); }
+        };
+        const draw = () => {
+          size();
+          gl.uniform1f(uProg, progress);
+          gl.uniform1f(uTime, time);
+          gl.uniform3fv(uPal, palettes[palette]);
+          gl.uniform2fv(uOrigin, origin);
+          gl.uniform1f(uSeed, seed);
+          gl.clearColor(0, 0, 0, 0);
+          gl.clear(gl.COLOR_BUFFER_BIT);
+          gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
+        };
+        const tick = now => {
+          const dt = last ? Math.min((now - last) / 1000, .05) : 0;
+          last = now;
+          time += dt;
+          // about 0.5 s in and 0.4 s out
+          progress = target > progress ? Math.min(target, progress + dt / .5) : Math.max(target, progress - dt / .4);
+          draw();
+          if (progress !== target) raf = requestAnimationFrame(tick);
+          else { raf = 0; last = 0; }
+        };
+        const go = to => {
+          target = to;
+          if (to === 1 && progress === 0) {
+            palette = (palette + 1 + Math.floor(Math.random() * (palettes.length - 1))) % palettes.length;
+            const a = Math.random() * Math.PI * 2, d = .45 + Math.random() * .4;
+            origin = [Math.cos(a) * d, Math.sin(a) * d];
+            seed = Math.random() * 100;
+          }
+          if (!raf) raf = requestAnimationFrame(tick);
+        };
+        wrap.addEventListener('pointerenter', () => go(1));
+        wrap.addEventListener('pointerleave', () => go(0));
+        draw();
+      };
+      if (src.complete && src.naturalWidth) start(); else src.addEventListener('load', start, { once: true });
+    })();
+
+    // ── Long author lists ──────────────────────────────────────
+    document.querySelectorAll('.pub-authors').forEach(authors => {
+      const count = authors.textContent.split(',').length;
+      if (count < 15) return;
+      authors.classList.add('is-clamped');
+      const more = document.createElement('button');
+      more.type = 'button';
+      more.className = 'pub-authors-toggle';
+      more.textContent = `Show all ${count} authors`;
+      more.addEventListener('click', () => {
+        authors.classList.remove('is-clamped');
+        more.remove();
+      });
+      authors.after(more);
     });
 
     // ── Scroll-in fade animation ───────────────────────────────

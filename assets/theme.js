@@ -11,7 +11,7 @@
       delete root.dataset.theme;
     }
     const dark = root.dataset.theme === 'dark' || (!root.dataset.theme && system.matches);
-    themeColor?.setAttribute('content', dark ? '#201f1c' : '#f5f1e9');
+    themeColor?.setAttribute('content', dark ? '#161615' : '#fafaf8');
   }
 
   try {
@@ -22,6 +22,14 @@
 
   system.addEventListener('change', () => applyTheme(root.dataset.theme));
   document.addEventListener('DOMContentLoaded', () => {
+    // Hairline under the sticky header once the page has scrolled.
+    const nav = document.querySelector('.site-nav');
+    if (nav) {
+      const onScroll = () => nav.classList.toggle('is-stuck', window.scrollY > 4);
+      onScroll();
+      window.addEventListener('scroll', onScroll, { passive: true });
+    }
+
     const control = document.querySelector('.theme-control');
     const select = control.querySelector('select');
     select.value = root.dataset.theme || 'system';

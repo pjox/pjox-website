@@ -95,7 +95,9 @@ def format_authors(raw: str) -> str:
 
 
 def tex_dashes(text: str) -> str:
-    """Turn TeX dash ligatures (--- and --) into real dashes."""
+    """Turn TeX dash ligatures (--- and --) and TeX spacing into plain text."""
+    # "\ " is a control space (e.g. "vs.\ Foo") and "~" a non-breaking space.
+    text = text.replace("\\ ", " ").replace("~", "\u00a0")
     return text.replace("---", "—").replace("--", "–")
 
 
@@ -198,7 +200,7 @@ def render_pub(entry: dict) -> str:
     year = entry.get("year", "").strip()
     title = entry.get("title", "Untitled").strip()
     title = re.sub(r"^\{(.*)\}$", r"\1", title)
-    title = tex_dashes(re.sub(r"\{([^}]*)\}", r"\1", title))
+    title = tex_dashes(re.sub(r"\{([^}]*)\}", r"\1", " ".join(title.split())))
 
     authors = format_authors(entry.get("author", ""))
     venue_text, venue_cls = get_venue_display(entry)
